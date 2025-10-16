@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Attendance</title>
+  </head>
+  <body>
+    <div class="attendance-container">
+      <h1>Employee Attendance</h1>
+
+      <form>
+        <input type="text" placeholder="Employee Name" required />
+        <input type="date" required />
+        <select>
+          <option value="present">Present</option>
+          <option value="absent">Absent</option>
+        </select>
+        <button type="button">Mark Attendance</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tony stark</td>
+            <td>2025-10-10</td>
+            <td class="status-present">Present</td>
+          </tr>
+          <tr>
+            <td>Steve Roger</td>
+            <td>2025-10-10</td>
+            <td class="status-absent">Absent</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
